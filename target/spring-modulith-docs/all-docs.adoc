@@ -1,0 +1,3 @@
+== EduPlateformeApplication
+plantuml::components.puml[,,format=svg]
+
