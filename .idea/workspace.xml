@@ -4,7 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2c5d53c0-4095-4185-bd2d-92f07ea4fe57" name="Changes" comment="" />
+    <list default="true" id="2c5d53c0-4095-4185-bd2d-92f07ea4fe57" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/application/command/createCourseCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/Course.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/CourseCode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/CourseId.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/TitleInformation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/appUsers.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/appUsers.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -14,6 +24,9 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
+        <option value="Enum" />
+        <option value="package-info" />
+        <option value="module-info" />
       </list>
     </option>
   </component>
@@ -53,7 +66,7 @@
     "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/media/jordan/Projet Madia/Projects/edu_plateforme/src/main/java/com/edu_plateforme",
+    "last_opened_file_path": "/media/jordan/Projet Madia/Projects/COMCAM",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -68,6 +81,10 @@
   }
 }]]></component>
   <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="com.edu_plateforme.courses.domain.enum" />
+      <recent name="com.edu_plateforme.courses.domain.model" />
+    </key>
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/main/java/com/edu_plateforme" />
     </key>
@@ -122,8 +139,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
-        <option value="bundled-js-predefined-d6986cc7102b-b598e85cdad2-JavaScript-IU-252.25557.131" />
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.26830.84" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.26830.84" />
       </set>
     </attachedChunks>
   </component>
@@ -135,6 +152,8 @@
       <option name="presentableId" value="Default" />
       <updated>1758534816586</updated>
       <workItem from="1758534817709" duration="8732000" />
+      <workItem from="1759394701302" duration="6689000" />
+      <workItem from="1759498790024" duration="4567000" />
     </task>
     <servers />
   </component>
