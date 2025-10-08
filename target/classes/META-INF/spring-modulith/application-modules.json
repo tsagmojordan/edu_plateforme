@@ -1,1 +1,1 @@
-{}
+{ "shared" : { "displayName" : "Shared", "basePackage" : "com.edu_plateforme.shared", "nested" : [], "type" : "closed", "shared" : false, "namedInterfaces" : { "<<UNNAMED>>" : [ "com.edu_plateforme.shared.Constant" ] }, "initializers" : [], "dependencies" : [] }, "users" : { "displayName" : "Users", "basePackage" : "com.edu_plateforme.users", "nested" : [], "type" : "closed", "shared" : false, "namedInterfaces" : { "<<UNNAMED>>" : [] }, "initializers" : [], "dependencies" : [] } }

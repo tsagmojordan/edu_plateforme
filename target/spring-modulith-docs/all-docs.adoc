@@ -1,3 +1,11 @@
 == EduPlateformeApplication
 plantuml::components.puml[,,format=svg]
 
+== Shared
+plantuml::module-shared.puml[,,format=svg]
+include::module-shared.adoc[]
+
+== Users
+plantuml::module-users.puml[,,format=svg]
+include::module-users.adoc[]
+

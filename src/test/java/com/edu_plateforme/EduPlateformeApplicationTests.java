@@ -1,5 +1,6 @@
 package com.edu_plateforme;
 
+import com.edu_plateforme.users.domain.vo.PreInscriptionReference;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.modulith.core.ApplicationModules;
@@ -24,5 +25,12 @@ class EduPlateformeApplicationTests {
     void createDocumentation(){
         ApplicationModules modules = ApplicationModules.of(EduPlateformeApplication.class);
         new Documenter(modules).writeDocumentation();
+    }
+
+
+    @Test
+    void testPreInscriptionGetReference(){
+        PreInscriptionReference preInscriptionReference = new PreInscriptionReference("Melong");
+        System.out.println(preInscriptionReference.getReference());
     }
 }

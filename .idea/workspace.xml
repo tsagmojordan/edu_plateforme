@@ -5,15 +5,46 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2c5d53c0-4095-4185-bd2d-92f07ea4fe57" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/application/command/createCourseCommand.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/Course.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/CourseCode.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/CourseId.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/TitleInformation.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/Constant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/command/SubmitStudentPreInscriptionCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/command/ValidateStudentPreInscriptionCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/dto/PreInscriptionSubmittedDtoResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/service/submitStudentPreInscriptionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/enums/PreInscriptionStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/PreInscription.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Teacher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Users.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/port/in/SubmitStudentPreInscriptionUseCase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/BirthDate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Email.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/EmergencyContact.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Level.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Matricule.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/PhoneNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/PreInscriptionReference.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/UserId.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/infrastructure/adapter/in/dto/PreInscriptionDetailsDtoRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/infrastructure/adapter/in/web/StudentController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/appUsers.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/appUsers.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/EduPlateformeApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/EduPlateformeApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/application/command/createCourseCommand.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/Course.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/CourseCode.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/CourseId.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/TitleInformation.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/package-info.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/appUsers.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/edu_plateforme/EduPlateformeApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/edu_plateforme/EduPlateformeApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/META-INF/spring-modulith/application-modules.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/EduPlateformeApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/spring-modulith-docs/all-docs.adoc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/spring-modulith-docs/components.puml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/com/edu_plateforme/EduPlateformeApplicationTests.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/com/edu_plateforme/ModularityTest.class" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,10 +54,12 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
-        <option value="Enum" />
         <option value="package-info" />
         <option value="module-info" />
+        <option value="Interface" />
+        <option value="Record" />
+        <option value="Enum" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -44,6 +77,9 @@
   &quot;associatedIndex&quot;: 3
 }</component>
   <component name="ProjectId" id="33396iuZkXl8QPQsjGCJ8urd54z" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -53,6 +89,8 @@
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "JUnit.EduPlateformeApplicationTests.applicationModules.executor": "Run",
     "JUnit.EduPlateformeApplicationTests.createDocumentation.executor": "Run",
+    "JUnit.EduPlateformeApplicationTests.executor": "Run",
+    "JUnit.EduPlateformeApplicationTests.testPreInscriptionReferenceGenerator.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RequestMappingsPanelOrder0": "0",
     "RequestMappingsPanelOrder1": "1",
@@ -82,14 +120,35 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
-      <recent name="com.edu_plateforme.courses.domain.enum" />
-      <recent name="com.edu_plateforme.courses.domain.model" />
+      <recent name="com.edu_plateforme.users.domain.vo" />
+      <recent name="com.edu_plateforme.users.domain.enums" />
+      <recent name="com.edu_plateforme.users.application.dto" />
+      <recent name="com.edu_plateforme.users.application" />
+      <recent name="com.edu_plateforme.users.domain.model" />
     </key>
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/main/java/com/edu_plateforme" />
     </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/enums" />
+    </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.EduPlateformeApplication">
+  <component name="RunManager" selected="JUnit.EduPlateformeApplicationTests.testPreInscriptionGetReference">
+    <configuration name="EduPlateformeApplicationTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="edu_plateforme" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.edu_plateforme.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.edu_plateforme" />
+      <option name="MAIN_CLASS_NAME" value="com.edu_plateforme.EduPlateformeApplicationTests" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="EduPlateformeApplicationTests.applicationModules" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="edu_plateforme" />
       <extension name="coverage">
@@ -122,6 +181,38 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="EduPlateformeApplicationTests.testPreInscriptionGetReference" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="edu_plateforme" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.edu_plateforme.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.edu_plateforme" />
+      <option name="MAIN_CLASS_NAME" value="com.edu_plateforme.EduPlateformeApplicationTests" />
+      <option name="METHOD_NAME" value="testPreInscriptionGetReference" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EduPlateformeApplicationTests.testPreInscriptionReferenceGenerator" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="edu_plateforme" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.edu_plateforme.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.edu_plateforme" />
+      <option name="MAIN_CLASS_NAME" value="com.edu_plateforme.EduPlateformeApplicationTests" />
+      <option name="METHOD_NAME" value="testPreInscriptionReferenceGenerator" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="EduPlateformeApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="edu_plateforme" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.edu_plateforme.EduPlateformeApplication" />
@@ -131,8 +222,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.EduPlateformeApplicationTests.createDocumentation" />
+        <item itemvalue="JUnit.EduPlateformeApplicationTests.testPreInscriptionGetReference" />
+        <item itemvalue="JUnit.EduPlateformeApplicationTests.testPreInscriptionReferenceGenerator" />
+        <item itemvalue="JUnit.EduPlateformeApplicationTests" />
         <item itemvalue="JUnit.EduPlateformeApplicationTests.applicationModules" />
+        <item itemvalue="JUnit.EduPlateformeApplicationTests.createDocumentation" />
       </list>
     </recent_temporary>
   </component>
@@ -154,10 +248,26 @@
       <workItem from="1758534817709" duration="8732000" />
       <workItem from="1759394701302" duration="6689000" />
       <workItem from="1759498790024" duration="4567000" />
+      <workItem from="1759736251625" duration="20898000" />
+      <workItem from="1759821314504" duration="12995000" />
+      <workItem from="1759913553687" duration="1524000" />
+      <workItem from="1759916100107" duration="632000" />
+      <workItem from="1759917151668" duration="15873000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>
