@@ -4,45 +4,68 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2c5d53c0-4095-4185-bd2d-92f07ea4fe57" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/Constant.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/command/SubmitStudentPreInscriptionCommand.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/command/ValidateStudentPreInscriptionCommand.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/dto/PreInscriptionSubmittedDtoResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/service/submitStudentPreInscriptionService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/enums/PreInscriptionStatus.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/PreInscription.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Student.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Teacher.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Users.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/port/in/SubmitStudentPreInscriptionUseCase.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Address.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/BirthDate.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Email.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/EmergencyContact.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Level.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Matricule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/PhoneNumber.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/PreInscriptionReference.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/UserId.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/infrastructure/adapter/in/dto/PreInscriptionDetailsDtoRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/infrastructure/adapter/in/web/StudentController.java" afterDir="false" />
+    <list default="true" id="2c5d53c0-4095-4185-bd2d-92f07ea4fe57" name="Changes" comment="commit">
+      <change afterPath="$PROJECT_DIR$/src/git" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/institution/domain/exceptions/InstitutionNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/application/command/RejectStudentPreInscriptionCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/application/command/SubmitStudentPreInscriptionCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/application/command/VerifyDocumentAuthenticityStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/application/exceptions/PreInscriptionFailedException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/application/service/submitStudentPreInscriptionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/model/PreInscription.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/port/out/EventPublisherPort.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/port/out/InstitutionRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/port/out/PreInscriptionRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/port/out/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/vo/ValidatorPreInscriptionUser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/in/web/StudentController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/SpringEventPublisherAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/config/PreInscriptionConfiguration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/DocumentProvided.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/FieldOfStudyInformation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/InstitutionInformation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/PreInscriptionNotificationEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/UserWorkingInServiceInformation.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/EduPlateformeApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/EduPlateformeApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/application/command/createCourseCommand.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/Course.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/CourseCode.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/CourseId.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/TitleInformation.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/package-info.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/appUsers.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/command/SubmitStudentPreInscriptionCommand.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/command/ValidateStudentPreInscriptionCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/application/command/ValidateStudentPreInscriptionCommand.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/dto/PreInscriptionSubmittedDtoResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/application/dto/PreInscriptionSubmittedDtoResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/service/submitStudentPreInscriptionService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/enums/PaymentAgencyEnum.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/enums/PaymentAgencyEnum.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/enums/PreInscriptionStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/enums/PreInscriptionStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/enums/ServiceCurrentlyProcessingPreInscriptionEnum.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/enums/ServiceCurrentlyProcessingPreInscriptionEnum.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/PreInscription.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/PreInscriptionDocumentsRequired.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/vo/PreInscriptionDocumentsRequired.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Student.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Student.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Users.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Users.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/port/in/SubmitStudentPreInscriptionUseCase.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/port/in/SubmitStudentPreInscriptionUseCase.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Address.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/Address.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Email.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/Email.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/EmergencyContact.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/EmergencyContact.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Matricule.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/Matricule.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/PhoneNumber.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/PhoneNumber.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/PreInscriptionFeesPayment.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/vo/PreInscriptionFeesPayment.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/PreInscriptionReference.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/vo/PreInscriptionReference.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/UserId.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/UserId.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/infrastructure/adapter/in/dto/PreInscriptionDetailsDtoRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/in/dto/PreInscriptionDetailsDtoRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/infrastructure/adapter/in/web/StudentController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/com/edu_plateforme/EduPlateformeApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/edu_plateforme/EduPlateformeApplicationTests.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/META-INF/spring-modulith/application-modules.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/application.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/EduPlateformeApplication.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/spring-modulith-docs/all-docs.adoc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/spring-modulith-docs/components.puml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/application/command/SubmitStudentPreInscriptionCommand.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/application/command/ValidateStudentPreInscriptionCommand.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/application/dto/PreInscriptionSubmittedDtoResponse.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/application/service/submitStudentPreInscriptionService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/domain/enums/PreInscriptionStatus.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/domain/model/PreInscription.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/domain/model/Student.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/domain/model/Users.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/domain/model/Users.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/domain/port/in/SubmitStudentPreInscriptionUseCase.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/domain/vo/Matricule.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/domain/vo/PreInscriptionReference.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/domain/vo/UserId.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/infrastructure/adapter/in/dto/PreInscriptionDetailsDtoRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/infrastructure/adapter/in/dto/PreInscriptionDetailsDtoRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/infrastructure/adapter/in/web/StudentController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/edu_plateforme/users/infrastructure/adapter/in/web/StudentController.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/test-classes/com/edu_plateforme/EduPlateformeApplicationTests.class" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/target/test-classes/com/edu_plateforme/ModularityTest.class" beforeDir="false" />
     </list>
@@ -56,9 +79,9 @@
       <list>
         <option value="package-info" />
         <option value="module-info" />
+        <option value="Enum" />
         <option value="Interface" />
         <option value="Record" />
-        <option value="Enum" />
         <option value="Class" />
       </list>
     </option>
@@ -66,6 +89,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;tsagmojordan&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/tsagmojordan/edu_plateforme.git&quot;,
+    &quot;accountId&quot;: &quot;c5cf6917-e310-46a3-9281-ca6f59bc436c&quot;
+  }
+}</component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -90,6 +125,7 @@
     "JUnit.EduPlateformeApplicationTests.applicationModules.executor": "Run",
     "JUnit.EduPlateformeApplicationTests.createDocumentation.executor": "Run",
     "JUnit.EduPlateformeApplicationTests.executor": "Run",
+    "JUnit.EduPlateformeApplicationTests.testPreInscriptionGetReference.executor": "Run",
     "JUnit.EduPlateformeApplicationTests.testPreInscriptionReferenceGenerator.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RequestMappingsPanelOrder0": "0",
@@ -104,7 +140,7 @@
     "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/media/jordan/Projet Madia/Projects/COMCAM",
+    "last_opened_file_path": "/media/jordan/Projet Madia/Projects/edu_plateforme/src/main/java/com/edu_plateforme",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -112,7 +148,7 @@
     "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.0",
+    "project.structure.side.proportion": "0.2",
     "settings.editor.selected.configurable": "preferences.lookFeel",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
@@ -120,11 +156,11 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
-      <recent name="com.edu_plateforme.users.domain.vo" />
-      <recent name="com.edu_plateforme.users.domain.enums" />
-      <recent name="com.edu_plateforme.users.application.dto" />
-      <recent name="com.edu_plateforme.users.application" />
-      <recent name="com.edu_plateforme.users.domain.model" />
+      <recent name="com.edu_plateforme.preInscriptions.infrastructure.adapter.out.repository" />
+      <recent name="com.edu_plateforme.preInscriptions.application.exceptions" />
+      <recent name="com.edu_plateforme.institution.domain.exceptions" />
+      <recent name="com.edu_plateforme.shared" />
+      <recent name="com.edu_plateforme.preInscriptions.domain.events" />
     </key>
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/main/java/com/edu_plateforme" />
@@ -132,8 +168,11 @@
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/enums" />
     </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.edu_plateforme.preInscriptions.application.command" />
+    </key>
   </component>
-  <component name="RunManager" selected="JUnit.EduPlateformeApplicationTests.testPreInscriptionGetReference">
+  <component name="RunManager" selected="Spring Boot.EduPlateformeApplication">
     <configuration name="EduPlateformeApplicationTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="edu_plateforme" />
       <extension name="coverage">
@@ -222,10 +261,10 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.EduPlateformeApplicationTests.applicationModules" />
         <item itemvalue="JUnit.EduPlateformeApplicationTests.testPreInscriptionGetReference" />
         <item itemvalue="JUnit.EduPlateformeApplicationTests.testPreInscriptionReferenceGenerator" />
         <item itemvalue="JUnit.EduPlateformeApplicationTests" />
-        <item itemvalue="JUnit.EduPlateformeApplicationTests.applicationModules" />
         <item itemvalue="JUnit.EduPlateformeApplicationTests.createDocumentation" />
       </list>
     </recent_temporary>
@@ -252,8 +291,18 @@
       <workItem from="1759821314504" duration="12995000" />
       <workItem from="1759913553687" duration="1524000" />
       <workItem from="1759916100107" duration="632000" />
-      <workItem from="1759917151668" duration="15873000" />
+      <workItem from="1759917151668" duration="22765000" />
+      <workItem from="1759998326001" duration="15792000" />
     </task>
+    <task id="LOCAL-00001" summary="commit">
+      <option name="closed" value="true" />
+      <created>1759935536918</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759935536918</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -269,5 +318,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit" />
   </component>
 </project>
