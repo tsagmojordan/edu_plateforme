@@ -1,6 +1,6 @@
 package com.edu_plateforme;
 
-import com.edu_plateforme.users.domain.vo.PreInscriptionReference;
+import com.edu_plateforme.preInscriptions.domain.vo.PreInscriptionReference;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.modulith.core.ApplicationModules;

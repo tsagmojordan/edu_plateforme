@@ -1,5 +1,6 @@
 package com.edu_plateforme.users.domain.model;
 
+import com.edu_plateforme.shared.*;
 import com.edu_plateforme.users.domain.vo.*;
 import java.util.List;
 
