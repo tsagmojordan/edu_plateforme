@@ -4,48 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2c5d53c0-4095-4185-bd2d-92f07ea4fe57" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/Constant.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/command/SubmitStudentPreInscriptionCommand.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/command/ValidateStudentPreInscriptionCommand.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/dto/PreInscriptionSubmittedDtoResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/application/service/submitStudentPreInscriptionService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/enums/PreInscriptionStatus.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/PreInscription.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Student.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Teacher.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/Users.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/port/in/SubmitStudentPreInscriptionUseCase.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Address.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/BirthDate.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Email.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/EmergencyContact.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Level.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/Matricule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/PhoneNumber.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/PreInscriptionReference.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/vo/UserId.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/infrastructure/adapter/in/dto/PreInscriptionDetailsDtoRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/infrastructure/adapter/in/web/StudentController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/EduPlateformeApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/EduPlateformeApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/application/command/createCourseCommand.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/Course.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/CourseCode.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/CourseId.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/model/TitleInformation.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/package-info.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/users/domain/model/appUsers.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/edu_plateforme/EduPlateformeApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/edu_plateforme/EduPlateformeApplicationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/META-INF/spring-modulith/application-modules.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/application.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/EduPlateformeApplication.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/spring-modulith-docs/all-docs.adoc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/spring-modulith-docs/components.puml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/com/edu_plateforme/EduPlateformeApplicationTests.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/com/edu_plateforme/ModularityTest.class" beforeDir="false" />
-    </list>
+    <list default="true" id="2c5d53c0-4095-4185-bd2d-92f07ea4fe57" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -84,40 +43,40 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "JUnit.EduPlateformeApplicationTests.applicationModules.executor": "Run",
-    "JUnit.EduPlateformeApplicationTests.createDocumentation.executor": "Run",
-    "JUnit.EduPlateformeApplicationTests.executor": "Run",
-    "JUnit.EduPlateformeApplicationTests.testPreInscriptionReferenceGenerator.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.EduPlateformeApplication.executor": "Run",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/media/jordan/Projet Madia/Projects/COMCAM",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;JUnit.EduPlateformeApplicationTests.applicationModules.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.EduPlateformeApplicationTests.createDocumentation.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.EduPlateformeApplicationTests.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.EduPlateformeApplicationTests.testPreInscriptionReferenceGenerator.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.EduPlateformeApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/media/jordan/Projet Madia/Projects/COMCAM&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="com.edu_plateforme.users.domain.vo" />
