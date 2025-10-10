@@ -16,8 +16,6 @@ public class PreInscription {
 
     String userId;
 
-
-
     private Date createdAt;
 
     private boolean isDeleted;

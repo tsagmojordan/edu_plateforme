@@ -4,7 +4,22 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2c5d53c0-4095-4185-bd2d-92f07ea4fe57" name="Changes" comment="" />
+    <list default="true" id="2c5d53c0-4095-4185-bd2d-92f07ea4fe57" name="Changes" comment="version recupéré">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/persistence/InstitutionRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/persistence/entities/PreInscriptionDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/persistence/entities/PreInscriptionDocumentsRequiredDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/persistence/entities/PreInscriptionFeesPaymentDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/persistence/entities/ValidatorPreInscriptionUserDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/edu_plateforme/preInscription/submitStudentPreInscriptionService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/model/PreInscription.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/domain/model/PreInscription.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/repository/InstitutionRepositoryImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/persistence/InstitutionRepositoryImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/repository/PreInscriptionRepositoryImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/persistence/PreInscriptionRepositoryImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/repository/UserRepositoryImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/preInscriptions/infrastructure/adapter/out/persistence/UserRepositoryImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/Address.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/edu_plateforme/shared/Address.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/edu_plateforme/shared/Address.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/edu_plateforme/shared/Address.class" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -15,16 +30,34 @@
       <list>
         <option value="package-info" />
         <option value="module-info" />
-        <option value="Interface" />
         <option value="Record" />
         <option value="Enum" />
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="recuperation2" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "tsagmojordan"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/tsagmojordan/edu_plateforme.git",
+    "accountId": "c5cf6917-e310-46a3-9281-ca6f59bc436c"
+  }
+}]]></component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -92,7 +125,7 @@
       <recent name="$PROJECT_DIR$/src/main/java/com/edu_plateforme/courses/domain/enums" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.EduPlateformeApplicationTests.testPreInscriptionGetReference">
+  <component name="RunManager" selected="JUnit.EduPlateformeApplicationTests.applicationModules">
     <configuration name="EduPlateformeApplicationTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="edu_plateforme" />
       <extension name="coverage">
@@ -181,10 +214,10 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.EduPlateformeApplicationTests.applicationModules" />
         <item itemvalue="JUnit.EduPlateformeApplicationTests.testPreInscriptionGetReference" />
         <item itemvalue="JUnit.EduPlateformeApplicationTests.testPreInscriptionReferenceGenerator" />
         <item itemvalue="JUnit.EduPlateformeApplicationTests" />
-        <item itemvalue="JUnit.EduPlateformeApplicationTests.applicationModules" />
         <item itemvalue="JUnit.EduPlateformeApplicationTests.createDocumentation" />
       </list>
     </recent_temporary>
@@ -212,6 +245,7 @@
       <workItem from="1759913553687" duration="1524000" />
       <workItem from="1759916100107" duration="632000" />
       <workItem from="1759917151668" duration="15873000" />
+      <workItem from="1760093536984" duration="5864000" />
     </task>
     <servers />
   </component>
@@ -228,5 +262,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="version recupéré" />
+    <option name="LAST_COMMIT_MESSAGE" value="version recupéré" />
   </component>
 </project>

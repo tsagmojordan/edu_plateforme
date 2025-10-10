@@ -1,4 +1,4 @@
-package com.edu_plateforme.preInscriptions.infrastructure.adapter.out.repository;
+package com.edu_plateforme.preInscriptions.infrastructure.adapter.out.persistence;
 
 import com.edu_plateforme.preInscriptions.domain.model.PreInscription;
 import com.edu_plateforme.preInscriptions.domain.port.out.PreInscriptionRepository;

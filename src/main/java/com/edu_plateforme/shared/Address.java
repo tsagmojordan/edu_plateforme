@@ -12,5 +12,6 @@ public record Address(String street, String city, String country) {
             throw new IllegalArgumentException("Address can't be shorter than 2 characters");
         }
 
+
     }
 }
