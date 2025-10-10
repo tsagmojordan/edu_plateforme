@@ -13,6 +13,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @Builder
 @Entity
+@Table(name = "Validator_PreInscription_User")
 public class ValidatorPreInscriptionUserDao {
     @Id @GeneratedValue(strategy = GenerationType.UUID)
     private String id;

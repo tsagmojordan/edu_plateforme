@@ -4,7 +4,7 @@ import com.edu_plateforme.preInscriptions.application.service.submitStudentPreIn
 import com.edu_plateforme.preInscriptions.domain.port.in.SubmitStudentPreInscriptionUseCase;
 import com.edu_plateforme.preInscriptions.domain.port.out.EventPublisherPort;
 import com.edu_plateforme.preInscriptions.domain.port.out.InstitutionRepository;
-import com.edu_plateforme.preInscriptions.domain.port.out.PreInscriptionRepository;
+import com.edu_plateforme.preInscriptions.domain.port.out.PreInscriptionDomainOutPutRepository;
 import com.edu_plateforme.preInscriptions.domain.port.out.UserRepository;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -14,11 +14,11 @@ public class PreInscriptionConfiguration {
 
     @Bean
     public SubmitStudentPreInscriptionUseCase submitStudentPreInscriptionUseCase(
-            PreInscriptionRepository preInscriptionRepository,
+            PreInscriptionDomainOutPutRepository preInscriptionDomainOutPutRepository,
             UserRepository userRepository,
             InstitutionRepository institutionRepository,
             EventPublisherPort publisher
     ){
-        return new submitStudentPreInscriptionService(preInscriptionRepository ,userRepository, publisher,institutionRepository);
+        return new submitStudentPreInscriptionService(preInscriptionDomainOutPutRepository,userRepository, publisher,institutionRepository);
     }
 }

@@ -30,7 +30,7 @@ class EduPlateformeApplicationTests {
 
     @Test
     void testPreInscriptionGetReference(){
-        PreInscriptionReference preInscriptionReference = new PreInscriptionReference("Melong");
-        System.out.println(preInscriptionReference.getReference());
+        PreInscriptionReference preInscriptionReference = new PreInscriptionReference("Melong","");
+        System.out.println(preInscriptionReference.reference());
     }
 }

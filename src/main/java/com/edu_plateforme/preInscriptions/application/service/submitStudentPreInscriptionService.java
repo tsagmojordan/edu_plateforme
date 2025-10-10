@@ -11,12 +11,11 @@ import com.edu_plateforme.preInscriptions.domain.vo.PreInscriptionReference;
 import com.edu_plateforme.shared.*;
 import com.edu_plateforme.preInscriptions.domain.model.PreInscription;
 import com.edu_plateforme.preInscriptions.domain.port.in.SubmitStudentPreInscriptionUseCase;
-import com.edu_plateforme.preInscriptions.domain.port.out.PreInscriptionRepository;
+import com.edu_plateforme.preInscriptions.domain.port.out.PreInscriptionDomainOutPutRepository;
 import com.edu_plateforme.preInscriptions.domain.port.out.UserRepository;
 import com.edu_plateforme.preInscriptions.domain.vo.ValidatorPreInscriptionUser;
 
 
-import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
@@ -25,14 +24,14 @@ import java.util.logging.Logger;
 
 public class submitStudentPreInscriptionService implements SubmitStudentPreInscriptionUseCase {
 
-    private final PreInscriptionRepository preInscriptionRepository;
+    private final PreInscriptionDomainOutPutRepository preInscriptionDomainOutPutRepository;
     private final UserRepository userRepository;
     private final EventPublisherPort publisher;
     private final InstitutionRepository institutionRepository;
     private static final Logger log = Logger.getLogger(submitStudentPreInscriptionService.class.getName());
 
-        public submitStudentPreInscriptionService(PreInscriptionRepository preInscriptionRepository, UserRepository userRepository, EventPublisherPort publisher, InstitutionRepository institutionRepository) {
-        this.preInscriptionRepository = preInscriptionRepository;
+        public submitStudentPreInscriptionService(PreInscriptionDomainOutPutRepository preInscriptionDomainOutPutRepository, UserRepository userRepository, EventPublisherPort publisher, InstitutionRepository institutionRepository) {
+        this.preInscriptionDomainOutPutRepository = preInscriptionDomainOutPutRepository;
         this.userRepository = userRepository;
         this.publisher = publisher;
         this.institutionRepository = institutionRepository;
@@ -77,14 +76,15 @@ public class submitStudentPreInscriptionService implements SubmitStudentPreInscr
         preInscription.setFieldOfStudyId(command.fieldOfStudyId());
         preInscription.setPreInscriptionDocumentsRequired(command.preInscriptionDocumentsRequired());
         preInscription.setPreInscriptionFeesPayment(command.preInscriptionFeesPayment());
+        preInscription.setServiceCurrentlyProcessingPreInscription(ServiceCurrentlyProcessingPreInscriptionEnum.REGULATION_SERVICE);
         preInscription.setDeleted(false);
         preInscription.setCreatedAt(new Date());
         preInscription.setPreInscriptionStatus(PreInscriptionStatus.PENDING);
-        preInscription.setPreInscriptionReference(new PreInscriptionReference(institution.institutionName()));
+        preInscription.setPreInscriptionReference(new PreInscriptionReference(institution.institutionName(),""));
 
-        log.info("pre-inscription has been created successfully");
+        log.info("pre-inscription has been created successfully with reference number:" +preInscription.getPreInscriptionReference().reference());
         log.info("saving pre-inscription to database");
-        preInscriptionRepository.save(preInscription);
+        preInscriptionDomainOutPutRepository.save(preInscription);
         log.info("sending event to notify pre-inscription has been created");
         publisher.publishEvent(preInscription);
         return new PreInscriptionSubmittedDtoResponse(preInscription.getPreInscriptionReference().toString(), command.userId());

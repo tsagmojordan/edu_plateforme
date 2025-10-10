@@ -11,13 +11,14 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @Builder
 @Entity
+@Table(name = "Pre_Inscription_Documents_Required")
 public class PreInscriptionDocumentsRequiredDao {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
     private String id;
     private String documentsName;
     private String documentsType;
-    @Column(unique = true)
+//    @Column(unique = true)
     private String documentsLink;
     private boolean isAuthentified;
 

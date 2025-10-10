@@ -2,8 +2,8 @@ package com.edu_plateforme.preInscriptions.domain.vo;
 
 import java.time.LocalDateTime;
 
-public record PreInscriptionReference(String schoolName) {
-    private static String reference;
+public record PreInscriptionReference(String schoolName,String reference) {
+    // private static String reference;
     public PreInscriptionReference {
         if (schoolName.isBlank()) {
             throw new IllegalArgumentException("School name can't be empty");
@@ -16,8 +16,9 @@ public record PreInscriptionReference(String schoolName) {
         }
         reference= "EDU-" + schoolName.substring(0, 3).toUpperCase() + "-" + LocalDateTime.now().getNano();
     }
+//
+//    public String getReference() {
+//        return reference;
+//    }
 
-    public String getReference() {
-        return reference;
-    }
 }

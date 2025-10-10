@@ -12,6 +12,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @Builder
 @Entity
+@Table(name = "Pre_Inscription_Fees_Payment")
 public class PreInscriptionFeesPaymentDao {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)

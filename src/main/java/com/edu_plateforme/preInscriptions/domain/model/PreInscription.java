@@ -151,6 +151,9 @@ public class PreInscription {
     }
 
     public Optional<String> getReasonIfPreInscriptionIsRejected() {
+        if (reasonIfPreInscriptionIsRejected==null){
+           return Optional.of("Not available");
+        }
         return reasonIfPreInscriptionIsRejected;
     }
 

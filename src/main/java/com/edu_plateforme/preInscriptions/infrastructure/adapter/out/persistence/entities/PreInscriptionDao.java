@@ -19,9 +19,10 @@ import java.util.List;
 @NoArgsConstructor
 @Builder
 @Entity
+@Table(name = "Pre_Inscription")
 public class PreInscriptionDao {
-    @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    @Id @GeneratedValue(strategy = GenerationType.UUID)
+    private String id;
 
     @Column(nullable = false)
     String userId;
